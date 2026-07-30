@@ -1,6 +1,6 @@
 ---
 slug: where-am-I
-title: Reflections on my current mental framework(s)
+title: Reflections
 authors: [rogelio]
 tags:  [introspection]
 ---
