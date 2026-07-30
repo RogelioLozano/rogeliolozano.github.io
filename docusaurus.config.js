@@ -8,12 +8,12 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Docs to connect the dots!',
-  tagline: 'Only through time time is conquered.',
+  title: 'Hi, I\'m Rogelio Lozano',
+  tagline: 'Welcome to my digital space.',
   favicon: 'static/img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://rogeliolozano.github.io',
+  url: 'https://rogeliolozano.dev',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
@@ -64,6 +64,12 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
+
+      colorMode: {
+        defaultMode: 'dark',
+        disableSwitch: false,
+        respectPrefersColorScheme: false,
+      },
 
       metadata: [
         {name: 'docs to connect the dots', content: 'transforming, information,knowledge, wisdom, machine, website, blog, web, app'},
