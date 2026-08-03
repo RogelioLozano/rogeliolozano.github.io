@@ -1,0 +1,46 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.Js - Tooling": {
+    "message": "Js - Herramientas",
+    "description": "The label for category Js - Tooling in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Js - Tooling.link.generated-index.description": {
+    "message": "Descripciones de herramientas usadas en el ecosistema de JS",
+    "description": "The generated-index page description for category Js - Tooling in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.CICD - Tooling": {
+    "message": "CICD - Herramientas",
+    "description": "The label for category CICD - Tooling in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.CICD - Tooling.link.generated-index.description": {
+    "message": "Conceptos de CI/CD y herramientas usadas para ello",
+    "description": "The generated-index page description for category CICD - Tooling in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.C/C++ tooling": {
+    "message": "C/C++ - Herramientas",
+    "description": "The label for category C/C++ tooling in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.C/C++ tooling.link.generated-index.description": {
+    "message": "Descripciones de herramientas usadas en el ecosistema de C/C++",
+    "description": "The generated-index page description for category C/C++ tooling in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.P2P Networks": {
+    "message": "Redes P2P",
+    "description": "The label for category P2P Networks in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.P2P Networks.link.generated-index.description": {
+    "message": "Conceptos para entender las redes Peer-to-Peer",
+    "description": "The generated-index page description for category P2P Networks in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.leyes-regulaciones": {
+    "message": "Leyes y regulaciones",
+    "description": "The label for category leyes-regulaciones in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.leyes-regulaciones.link.generated-index.description": {
+    "message": "Información clave para entender relaciones de trabajo y prestaciones de servicios",
+    "description": "The generated-index page description for category leyes-regulaciones in sidebar tutorialSidebar"
+  }
+}
